@@ -6,13 +6,13 @@ export default function About() {
       <div className="about-image">
         <img
           src={profile}
-          alt="Elisha Oigara"
+          alt="Elisha Lambert Oigara"
           loading="lazy"
           width="420"
           height="490"
         />
         <div className="photo-caption">
-          <span>ELISHA OIGARA</span>
+          <span>ELISHA LAMBERT OIGARA</span>
           <span>NAIROBI, KE ↗</span>
         </div>
       </div>
@@ -24,9 +24,9 @@ export default function About() {
           <span className="muted-heading">A builder by choice.</span>
         </h2>
         <p>
-          I’m Elisha Oigara, a full-stack developer based in Nairobi. I enjoy
-          taking an idea apart, understanding what makes it useful, and turning
-          it into something people can actually work with.
+          I’m Elisha Lambert Oigara, a full-stack developer based in Nairobi. I
+          enjoy taking an idea apart, understanding what makes it useful, and
+          turning it into something people can actually work with.
         </p>
         <p>
           My work spans AI assistants, retail software, social products, and

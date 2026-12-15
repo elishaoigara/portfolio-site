@@ -238,12 +238,14 @@ button:disabled {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
   height: 88px;
 }
 .wordmark {
   display: flex;
   align-items: center;
   gap: 13px;
+  min-width: 0;
   font-size: 14px;
   font-weight: 700;
   line-height: 1.4;
@@ -254,6 +256,7 @@ button:disabled {
   width: 40px;
   height: 40px;
   border-radius: 50%;
+  flex-shrink: 0;
   display: grid;
   place-items: center;
   font-family: var(--display);
@@ -287,6 +290,8 @@ button:disabled {
 }
 .nav-toggle {
   display: none;
+  flex-shrink: 0;
+  white-space: nowrap;
   background: none;
   border: 1px solid var(--line);
   padding: 8px 12px;
@@ -1238,6 +1243,7 @@ button:disabled {
 .photo-caption {
   display: flex;
   justify-content: space-between;
+  gap: 12px;
   font-size: 8px;
   letter-spacing: 0.07em;
   padding-top: 13px;
@@ -1876,6 +1882,18 @@ button:disabled {
 @media (max-width: 380px) {
   .container {
     width: calc(100% - 32px);
+  }
+  .nav {
+    gap: 12px;
+  }
+  .wordmark {
+    gap: 10px;
+    font-size: 13px;
+  }
+  .monogram {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
   }
   .hero h1 {
     font-size: 42px;

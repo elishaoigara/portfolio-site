@@ -6,6 +6,7 @@ test.beforeEach(async ({ page }) => {
 test("shows curated projects, correct metadata and valid section targets", async ({
   page,
 }) => {
+  await expect(page).toHaveTitle(/Elisha Lambert Oigara/);
   await expect(page.locator("h1")).toContainText("Useful products.");
   await expect(page.locator(".project-card")).toHaveCount(6);
   const missing = await page

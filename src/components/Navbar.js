@@ -38,12 +38,16 @@ export default function Navbar() {
   return (
     <header className="site-header">
       <nav className="container nav" aria-label="Main navigation">
-        <a className="wordmark" href="#hero" aria-label="Elisha Oigara home">
+        <a
+          className="wordmark"
+          href="#hero"
+          aria-label="Elisha Lambert Oigara home"
+        >
           <span className="monogram" aria-hidden="true">
             eo.
           </span>
           <span>
-            Elisha Oigara
+            Elisha Lambert Oigara
             <span className="wordmark-role">Developer & product builder</span>
           </span>
         </a>
