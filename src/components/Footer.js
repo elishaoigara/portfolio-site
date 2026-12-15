@@ -6,7 +6,7 @@ export default function Footer() {
         <a href="#hero" className="footer-name">
           eo<span>.</span>
         </a>
-        <span>© {new Date().getFullYear()} Elisha Oigara</span>
+        <span>© {new Date().getFullYear()} Elisha Lambert Oigara</span>
         <span>Thoughtfully built in Nairobi.</span>
         <a href="#hero">Back to top ↑</a>
       </div>

@@ -1,4 +1,4 @@
-# Elisha Oigara — Portfolio
+# Elisha Lambert Oigara — Portfolio
 
 A responsive React portfolio for a Nairobi-based full-stack developer and AI product builder. The site leads with six selected projects, useful capabilities, and clear ways to start a conversation.
 

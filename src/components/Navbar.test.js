@@ -17,3 +17,9 @@ test("opens the mobile disclosure and restores focus on Escape", () => {
   ).not.toBeInTheDocument();
   expect(toggle).toHaveFocus();
 });
+test("displays the full name in the home link wordmark", () => {
+  render(<Navbar />);
+  expect(
+    screen.getByRole("link", { name: "Elisha Lambert Oigara home" }),
+  ).toHaveTextContent("Elisha Lambert Oigara");
+});
